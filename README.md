@@ -60,7 +60,7 @@ No runtime dependencies. Tested with Node 20+.
 
 ## Limitations
 
-Locale-specific formats are detected but not converted.
+Only JSON syntax is checked; locale-specific formats are not detected.
 
 ## Contributing
 
