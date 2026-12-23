@@ -1,6 +1,6 @@
 # gusam
 
-gusam is a small TypeScript tool for diff scan on JSON documents: it reads input, reports what it finds, and exits with a clear status code.
+With a default limit of 1241 findings, gusam is a command-line program that checks its input and prints one line per problem.
 
 gusam: compact json utility for diff scan (typescript)
 
